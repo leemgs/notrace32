@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/repo-logo.svg" alt="notrace32 logo" width="100%">
-</p>
-
 
           NOTRACE32 For Android/ARM Emulator
          =====================================
