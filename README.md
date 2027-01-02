@@ -4,6 +4,8 @@
 
 # notrace32
 
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — repository tree map, component breakdown, debug flow and dashboard charts generated from this repository's own files.
+
 Automatically exported from code.google.com/p/notrace32
 
 ## 개요
